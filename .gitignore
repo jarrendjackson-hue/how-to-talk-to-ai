@@ -1,0 +1,9 @@
+# macOS
+.DS_Store
+
+# env / secrets (none expected in this repo, but guard anyway)
+.env
+.env.*
+*.key
+*.pem
+secrets*
